@@ -1,0 +1,16 @@
+{
+  "name": "opencode-hoonify-auth",
+  "version": "0.3.0",
+  "description": "Hoonify provider for Magpie · dynamic catalog and OpenAI Chat Completions",
+  "type": "module",
+  "main": "./index.mjs",
+  "keywords": ["opencode", "opencode-plugin", "hoonify", "magpie-plugin"],
+  "license": "MIT",
+  "scripts": {"test": "bun test"},
+  "magpie": {
+    "name": "Hoonify",
+    "summary": {"zh":"按账号同步模型，支持量化选择、Top-K 和容量退避。","en":"Per-account models, quantization, Top-K and capacity backoff."},
+    "maxConcurrency": 4,
+    "options": {"quantization":"auto","topK":0,"modelAllowlist":[],"modelBlocklist":[],"hideDeprecated":true,"capacityRetries":1}
+  }
+}
